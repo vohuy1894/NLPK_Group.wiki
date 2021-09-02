@@ -1,2 +1,4 @@
 Welcome to the NLPK_Group wiki!
-NLP-ICE-1
+
+Table of Contents:
+* NLP-ICE-1
