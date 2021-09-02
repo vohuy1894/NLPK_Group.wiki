@@ -1,4 +1,5 @@
-Welcome to the NLPK_Group wiki!
+# Welcome to the NLPK_Group wiki!
+### CSCE 5290: Natural Language Processing
 
-Table of Contents:
+## Table of Contents:
 * NLP-ICE-1
