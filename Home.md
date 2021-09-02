@@ -1,8 +1,7 @@
-# Home Page
+# CSCE 5290: Natural Language Processing
 
 Welcome to the NLPK_Group wiki!
 
-### CSCE 5290: Natural Language Processing
 ### Group Members: 
 * Huy Vo
 * Richard Tran
