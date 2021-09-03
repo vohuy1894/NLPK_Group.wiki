@@ -78,6 +78,6 @@ As you can see from the chart, the 10 most common words (excluding stop words) o
 
 ## Other Visualizations
 ### Bar Plot
- https://github.com/vohuy1894/NLPK_Group/blob/32299cf5b1ac1572835a57e4449b98c8999d18ad/bar_plot.JPG 
+![](https://github.com/vohuy1894/NLPK_Group/blob/32299cf5b1ac1572835a57e4449b98c8999d18ad/bar_plot.JPG) 
 ### Word Cloud
-https://github.com/vohuy1894/NLPK_Group/blob/32299cf5b1ac1572835a57e4449b98c8999d18ad/word_cloud.png
+![](https://github.com/vohuy1894/NLPK_Group/blob/32299cf5b1ac1572835a57e4449b98c8999d18ad/word_cloud.png)
