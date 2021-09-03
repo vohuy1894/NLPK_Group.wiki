@@ -1,5 +1,6 @@
 # NLP In-Class Exercise (ICE) 1 
 
+## Instructions
 ### Coding Exercise:
 Write a code to tokenize the text and grab contents from a webpage where you can find information about SpaceX. Use stopwords and use the above strategy to calculate the frequency. The graph should display the first 10 high distribution words in the webpage while ignoring others. If the frequency of the word is less the 5 times ignore those words as well. 
 
@@ -54,5 +55,23 @@ sorted(freq.items(), key=lambda item: item[1], reverse=True)
 # Plot top 10 distribution words
 freq.plot(10, cumulative=False)  # plot 10 high frequency keywords
 ```
+### Summary
+For this exercise, we grabbed the text data from the _Wikipedia_ page on [Space X](https://en.wikipedia.org/wiki/SpaceX). We stripped the HTML tags using the Beautiful Soup library, split the text into tokens, and counted the frequency distribution of the tokens (words) using the NLTK library, excluding stop words and any tokens with a count of less than 5. The plot is shown below.
 
-For this exercise, we grabbed the text data from the _Wikipedia_ page on [Space X](https://en.wikipedia.org/wiki/SpaceX). We stripped the HTML tags using the Beautiful Soup library, split the text into tokens, and counted the frequency distribution of the tokens (words) using the NLTK library, excluding stop words and any tokens with a count of less than 5. 
+## Frequency Plot Distribution
+![alt text][image]
+
+[image]: https://github.com/vohuy1894/NLPK_Group/blob/697303230513d6fd7a8e2a22f4db2bc8c6a94c71/freq_plot.JPG "Frequency Plot Distribution"
+
+### Summary
+As you can see from the chart, the 10 most common words (excluding stop words) on our page were as follows:
+* original (175)
+* SpaceX (144)
+* launch (96)
+* Falcon (92)
+* Retrieved1 (87)
+* first (80)
+* 9 (75)
+* Space (72)
+* May (69)
+* March (63)
