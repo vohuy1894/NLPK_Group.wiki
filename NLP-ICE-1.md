@@ -8,7 +8,8 @@ Write a code to tokenize the text and grab contents from a webpage where you can
 2.   Based on high frequency words what information you can extract from the graph?
 3.   Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
 
-`from bs4 import BeautifulSoup
+```python
+from bs4 import BeautifulSoup
 import matplotlib
 import urllib.request
 
@@ -47,4 +48,5 @@ for key, values in list(freq.items()):
 sorted(freq.items(), key=lambda item: item[1], reverse=True)  
 
 # print top 10 distribution words
-freq.plot(10, cumulative=False)  # print 10 high frequency keywords`
+freq.plot(10, cumulative=False)  # print 10 high frequency keywords
+```
