@@ -8,6 +8,8 @@ Write a code to tokenize the text and grab contents from a webpage where you can
 2.   Based on high frequency words what information you can extract from the graph?
 3.   Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
 
+
+## Code
 ```python
 # import libraries
 from bs4 import BeautifulSoup
@@ -52,3 +54,5 @@ sorted(freq.items(), key=lambda item: item[1], reverse=True)
 # Plot top 10 distribution words
 freq.plot(10, cumulative=False)  # plot 10 high frequency keywords
 ```
+
+For this exercise, we grabbed the text data from the _Wikipedia_ page on [Space X](https://en.wikipedia.org/wiki/SpaceX). We stripped the HTML tags using the Beautiful Soup library, split the text into tokens, and counted the frequency distribution of the tokens (words) using the NLTK library, excluding stop words and any tokens with a count of less than 5. 
