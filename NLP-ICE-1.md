@@ -9,6 +9,7 @@ Write a code to tokenize the text and grab contents from a webpage where you can
 3.   Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
 
 ```python
+# import libraries
 from bs4 import BeautifulSoup
 import matplotlib
 import urllib.request
@@ -17,6 +18,7 @@ import nltk
 
 from nltk.corpus import stopwords
 
+# Set variables
 response = urllib.request.urlopen('https://en.wikipedia.org/wiki/SpaceX')
 
 html = response.read()
@@ -44,9 +46,9 @@ for key, values in list(freq.items()):
     if values < 5:
         del freq[key]
 
-# sorting the high frequency words
+# Sorting the high frequency words
 sorted(freq.items(), key=lambda item: item[1], reverse=True)  
 
-# print top 10 distribution words
-freq.plot(10, cumulative=False)  # print 10 high frequency keywords
+# Plot top 10 distribution words
+freq.plot(10, cumulative=False)  # plot 10 high frequency keywords
 ```
