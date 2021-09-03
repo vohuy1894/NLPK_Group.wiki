@@ -9,4 +9,4 @@ Welcome to the NLPK_Group wiki!
 * Nikhil Gaur
 
 ## Table of Contents:
-* [NLP-ICE-1](https://github.com/vohuy1894/NLPK_Group/wiki/NLP-ICE-1)
+* Lab 1: [NLP-ICE-1](https://github.com/vohuy1894/NLPK_Group/wiki/NLP-ICE-1) (9/2)
